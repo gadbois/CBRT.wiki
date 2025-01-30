@@ -1,1 +1,1 @@
-Welcome to the CBRT wiki!
+Welcome to the WECOL wiki!
